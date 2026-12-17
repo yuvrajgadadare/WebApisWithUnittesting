@@ -17,7 +17,7 @@ namespace UnitTestingForApis
         {
             var response = await client.GetAsync("/api/Student/all");
             var statusCode = (int)response.StatusCode;
-            Assert.Equal(204, statusCode);
+            Assert.Equal(200, statusCode);
         }
         [Fact]
         public async Task Test2()
